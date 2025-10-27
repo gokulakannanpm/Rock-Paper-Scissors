@@ -1,0 +1,132 @@
+body{
+    font-family: Roboto, Arial;
+    background-color: rgb(229, 243, 255);
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+}
+
+
+#gametitle{
+    text-align: center;
+    font-family: 'cursive',monospace;
+    margin-bottom: 30px;
+}
+
+.icon-space{
+    margin-top: 10px;
+    border: 2px solid;
+    padding: 25px;
+    background-color: white;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.icon-space button{
+    height: 110px;
+    width: 115px;
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+    border: none;
+    overflow: hidden;
+    cursor: pointer;
+    margin-right: 10px;
+    background-color: transparent;
+}
+
+.icon-space button:hover{
+    opacity: 0.7;
+    transform: scale(1.1);
+    transition: opacity 0.15s ease;
+    box-shadow: 4px 4px 8px black;
+}
+
+.rock-button{
+    background-image: url('icons/rock.png');
+}
+
+.paper-button{
+    background-image: url('icons/paper.png');
+}
+
+.scissors-button{
+    background-image: url('icons/scissors.jpg');
+}
+
+.score-details{
+    margin-top: 5px;
+    align-items: center;
+    border: 2px solid;
+    text-align: center;
+    border-radius: 20px;
+    padding-left: 65px;
+    padding-right: 60px;
+}
+
+.js-result{
+    font-family:'Luckiest Guy', cursive;
+    font-weight:bold;
+    margin-left: 30px;
+    text-align: center;
+    font-size: 30px;
+    max-width: 200px;
+}
+
+.js-move{
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+}
+
+.js-score{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.icon{
+    height: 60px;
+    align-items: center;
+    justify-content: center;
+    margin-top: -15px;
+    margin-left: 10px;
+    margin-right: 10px;
+    
+}
+
+.hidden {
+  display: none;
+  border: none;
+}
+.winner{
+    transform: scale(7.5);
+    transition: transform 0.3s ease;
+}
+
+.reset-button, 
+.auto-play-button{
+    background-color: rgb(255, 211, 149);
+    border: none;
+    border-radius: 5px;
+    height: 40px;
+    width: 100px;
+    padding-top: 2px;
+    margin-top: 25px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.reset-button:hover,
+.auto-play-button:hover{
+    opacity: 0.7;
+    transform: scale(0.95);
+    transition: opacity 0.17s ease;
+    box-shadow: 4px 4px 10px black;
+}
